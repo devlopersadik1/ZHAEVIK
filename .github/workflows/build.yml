@@ -7,6 +7,7 @@ on:
     paths:
       - 'version.json'
       - 'app/src/main/java/**'
+      - 'scripts/build_all_apks.sh'
       - '.github/workflows/build.yml'
   workflow_dispatch:
 

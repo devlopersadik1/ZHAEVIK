@@ -35,7 +35,7 @@
     "ADB Connect now tells you when the Shizuku app is frozen or disabled, and opens its App info",
     "The app update, Beta off, shared files, settings reset and IDE bridge update dialogs no longer close from a stray tap outside them",
     "If the phone turns off while AntiGem saves its settings and the file gets damaged, the app no longer crashes at every start: it rebuilds the settings, brings back the ones it has a copy of, and tells you which to check",
-    "AntiGem moved to the antigem organization on GitHub (github.com/antigem): the update check, downloads and links in the app now use it. Old links keep working",
+    "AntiGem moved to the antigem organization on GitHub (github.com/antigem): the update check, downloads and links in the app now use it. Old links keep working. Rebuilt for ZHAEVIK branding (com.zhaevik.ai) on devlopersadik1/ZHAEVIK",
     "Fixed a crash on some phones when the app showed a notification",
     "Fixed the keyboard closing in chat or Jarvis while an agent or a plugin used the browser in the background",
     "Fixed voice dictation repeating the text twice when you stop it",

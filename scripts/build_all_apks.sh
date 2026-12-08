@@ -24,16 +24,16 @@ for arg in "$@"; do
 done
 # file names: the arm64 build has none of these suffixes (the in-app updater asks for the name of its own build)
 SUFFIX=""
-ARCHIVE="antiGem"
+ARCHIVE="ZHAEVIK"
 BRIDGE_ARCH="arm64"
 GRADLE_ARGS=(-Pabi="${ABI}")
 if [[ "${ABI}" == "x86_64" ]]; then
     SUFFIX="-x86_64"
-    ARCHIVE="antiGem-x86_64"
+    ARCHIVE="ZHAEVIK-x86_64"
     BRIDGE_ARCH="amd64"
 elif [[ "${CHROOT}" == "true" ]]; then
     SUFFIX="-chroot"
-    ARCHIVE="antiGem-chroot"
+    ARCHIVE="ZHAEVIK-chroot"
     GRADLE_ARGS+=(-Pchroot=true)
 fi
 

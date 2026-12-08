@@ -52,9 +52,7 @@ jobs:
           CHANNEL=$(python3 scripts/release_version.py channel)
           CHANGELOG=$(python3 scripts/release_version.py changelog)
           if [ "$CHANNEL" = "beta" ]; then
-            CHANGELOG="Beta for testing: it installs over the stable app and keeps your data. Going back to the stable version means waiting for the next stable release (or uninstalling).
-
-${CHANGELOG}"
+            CHANGELOG="Beta for testing: it installs over the stable app and keeps your data. Going back to the stable version means waiting for the next stable release (or uninstalling).${CHANGELOG}"
             echo "prerelease=true" >> $GITHUB_OUTPUT
             echo "make_latest=false" >> $GITHUB_OUTPUT
           else

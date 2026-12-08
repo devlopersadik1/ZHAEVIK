@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/readme/icon.svg" alt="ZHAEVIK app icon" width="112">
+<img src="docs/readme/icon.png" alt="ZHAEVIK app icon" width="112">
 
 # ZHAEVIK
 

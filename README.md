@@ -13,7 +13,7 @@
 [![License](https://img.shields.io/badge/License-GPLv3-blue?style=flat-square)](LICENSE)
 [![Releases](https://img.shields.io/github/v/release/devlopersadik1/ZHAEVIK?style=flat-square&label=Download)](https://github.com/devlopersadik1/ZHAEVIK/releases)
 
-[Download](https://github.com/devlopersadik1/ZHAEVIK/releases) · [Website](https://antigem.github.io/) · [Docs & guides](https://antigem.github.io/docs/) · [Changelog](CHANGELOG.md) · [VS Code extension](https://github.com/antigem/antigem_vscode_extension) · [Plugin SDK](extension_docs/README.md) · [Discord](https://discord.gg/pJvvTDTc6G) · [WhatsApp community](https://chat.whatsapp.com/IGQX8q9zSVV0RarG70sclV)
+[Download](https://github.com/devlopersadik1/ZHAEVIK/releases) · [Website](https://github.com/devlopersadik1/ZHAEVIK) · [Docs & guides](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs) · [Changelog](CHANGELOG.md) · VS Code extension repository link pending · [Plugin SDK](extension_docs/README.md) · [Discord](https://discord.gg/pJvvTDTc6G) · [WhatsApp community](https://chat.whatsapp.com/IGQX8q9zSVV0RarG70sclV)
 
 <br>
 
@@ -77,7 +77,7 @@ A full tour on a real phone: launch, chats, settings and themes, then Claude Cod
 
 ## What you get
 
-A short tour of everything in the app. Every title opens its full guide on the [website](https://antigem.github.io/docs/). For AI tools, the whole documentation is also one text file: [llms-full.txt](https://antigem.github.io/llms-full.txt) (index: [llms.txt](https://antigem.github.io/llms.txt)).
+A short tour of everything in the app. Every title opens its full guide on the [website](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs). The available user guides are in the [GitHub user_docs folder](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs).
 
 ### Five coding agents
 
@@ -85,57 +85,57 @@ Each one is the real CLI of its maker, running in the app's Linux environment. T
 
 | Agent | In short |
 | :--- | :--- |
-| [**Antigravity**](https://antigem.github.io/docs/agents/antigravity/) | Google's `agy` CLI on your Google plan: live quota, security presets and cloud agents. |
-| [**Claude Code**](https://antigem.github.io/docs/agents/claude-code/) | Anthropic's `claude` CLI: your Claude plan or Console account, or OpenRouter, Kimi, DeepSeek and GLM with your own key. |
-| [**OpenCode**](https://antigem.github.io/docs/agents/opencode/) | The open-source agent: 200+ providers, local models with Ollama or LM Studio, and free models with no account. |
-| [**Codex**](https://antigem.github.io/docs/agents/codex/) | OpenAI's `codex` CLI with your ChatGPT account: plan mode, `/review` and queued messages. |
-| [**DeepSeek Harness**](https://antigem.github.io/docs/agents/deepseek-harness/) | DeepSeek's `dsh`: 24 built-in providers or your own OpenAI, Anthropic or Gemini endpoint. In the normal (arm64) app for now. |
+| [**Antigravity**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs) | Google's `agy` CLI on your Google plan: live quota, security presets and cloud agents. |
+| [**Claude Code**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs) | Anthropic's `claude` CLI: your Claude plan or Console account, or OpenRouter, Kimi, DeepSeek and GLM with your own key. |
+| [**OpenCode**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs) | The open-source agent: 200+ providers, local models with Ollama or LM Studio, and free models with no account. |
+| [**Codex**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs) | OpenAI's `codex` CLI with your ChatGPT account: plan mode, `/review` and queued messages. |
+| [**DeepSeek Harness**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs) | DeepSeek's `dsh`: 24 built-in providers or your own OpenAI, Anthropic or Gemini endpoint. In the normal (arm64) app for now. |
 
-- [**Bring your own models**](https://antigem.github.io/docs/agents/bring-your-own-models/): use other providers, local models and free models with your own keys.
-- [**On-device models**](https://antigem.github.io/docs/power-features/on-device-models/): chat offline with a model that runs on the phone's GPU.
+- [**Bring your own models**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): use other providers, local models and free models with your own keys.
+- [**On-device models**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): chat offline with a model that runs on the phone's GPU.
 
 ### Chat and voice
 
-- [**Chat**](https://antigem.github.io/docs/using-the-app/chat/): streaming replies, tool cards with diffs, approvals, plan mode, subagents, images, costs and slash commands.
-- [**Jarvis**](https://antigem.github.io/docs/power-features/jarvis/): use the whole app by voice and hand over long tasks, even with the screen off.
-- [**Teams**](https://antigem.github.io/docs/power-features/teams/): AI members you work with like colleagues, each with a role, a memory and their own agent.
-- [**Global context**](https://antigem.github.io/docs/tools-and-extensions/global-context/) and [**agent memory**](https://antigem.github.io/docs/tools-and-extensions/agent-memory/): standing instructions and memory shared by every agent.
+- [**Chat**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): streaming replies, tool cards with diffs, approvals, plan mode, subagents, images, costs and slash commands.
+- [**Jarvis**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): use the whole app by voice and hand over long tasks, even with the screen off.
+- [**Teams**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): AI members you work with like colleagues, each with a role, a memory and their own agent.
+- [**Global context**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs) and [**agent memory**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): standing instructions and memory shared by every agent.
 
 ### Build on the phone
 
-- [**Linux terminal**](https://antigem.github.io/docs/using-the-app/terminal/): Termux packages with `pkg`, Python, Node, Git and Go. No root and no proot.
-- [**Code editor and Git**](https://antigem.github.io/docs/using-the-app/editor-and-git/): a touch-friendly editor, diffs, commit, pull and push, plus [GitHub](https://antigem.github.io/docs/power-features/github/) sign-in.
-- [**Browser**](https://antigem.github.io/docs/using-the-app/browser/): preview your site, let the agent click around, or drive it with Playwright and Puppeteer.
-- [**Build Android apps**](https://antigem.github.io/docs/power-features/android-development/): Kotlin / Compose, Flutter and React Native, built on the phone.
-- [**Ubuntu chroot**](https://antigem.github.io/docs/power-features/ubuntu-chroot/): on rooted phones, a real Ubuntu with `apt`, `glibc` and `sudo` at full speed.
-- [**Linux desktop**](https://antigem.github.io/docs/power-features/x11-desktop/): XFCE or LXQt and Linux GUI apps through Termux:X11.
-- [**Checkpoints**](https://antigem.github.io/docs/power-features/project-checkpoints/): a hidden copy of the project before every message, to undo what an agent did.
+- [**Linux terminal**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): Termux packages with `pkg`, Python, Node, Git and Go. No root and no proot.
+- [**Code editor and Git**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): a touch-friendly editor, diffs, commit, pull and push, plus [GitHub](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs) sign-in.
+- [**Browser**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): preview your site, let the agent click around, or drive it with Playwright and Puppeteer.
+- [**Build Android apps**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): Kotlin / Compose, Flutter and React Native, built on the phone.
+- [**Ubuntu chroot**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): on rooted phones, a real Ubuntu with `apt`, `glibc` and `sudo` at full speed.
+- [**Linux desktop**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): XFCE or LXQt and Linux GUI apps through Termux:X11.
+- [**Checkpoints**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): a hidden copy of the project before every message, to undo what an agent did.
 
 ### Tools for your agents
 
-- [**Built-in MCP servers**](https://antigem.github.io/docs/tools-and-extensions/built-in-mcp-servers/): one tap gives every agent the browser, the terminal, your phone, your notes, themes, pets and more.
-- [**Plugins**](https://antigem.github.io/docs/tools-and-extensions/custom-plugins/) and [**skills**](https://antigem.github.io/docs/tools-and-extensions/skills/): add tools and know-how to the agents, from a ZIP or a GitHub repository ([Plugin SDK](extension_docs/README.md)).
-- [**Mini apps**](https://antigem.github.io/docs/power-features/mini-apps/): small apps that run like real Android apps, from the store or built by an agent.
-- [**Reverse engineering**](https://antigem.github.io/docs/power-features/reverse-engineering/): REA lets agents unpack APKs and dig into Flutter, React Native and native code.
-- [**Android automation**](https://antigem.github.io/docs/power-features/android-automation/): agents tap, type and read the phone, or use apps on a hidden virtual screen (beta).
-- [**Network Interceptor**](https://antigem.github.io/docs/power-features/network-interceptor/): see, edit and replay what the apps on your phone send, and let agents read the traffic.
+- [**Built-in MCP servers**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): one tap gives every agent the browser, the terminal, your phone, your notes, themes, pets and more.
+- [**Plugins**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs) and [**skills**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): add tools and know-how to the agents, from a ZIP or a GitHub repository ([Plugin SDK](extension_docs/README.md)).
+- [**Mini apps**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): small apps that run like real Android apps, from the store or built by an agent.
+- [**Reverse engineering**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): REA lets agents unpack APKs and dig into Flutter, React Native and native code.
+- [**Android automation**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): agents tap, type and read the phone, or use apps on a hidden virtual screen (beta).
+- [**Network Interceptor**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): see, edit and replay what the apps on your phone send, and let agents read the traffic.
 
 ### Your phone, your way
 
-- [**Themes**](https://antigem.github.io/docs/settings/themes/): light, dark and custom themes, with drawn wallpapers or your own picture.
-- [**Pets**](https://antigem.github.io/docs/power-features/pets/): Gemmy and friends show which chats need you, even over other apps, with more in the Pet Store.
-- [**Floating chat**](https://antigem.github.io/docs/using-the-app/floating-chat-and-gemmy/): chat and keep notes on top of any other app.
-- [**Home screen**](https://antigem.github.io/docs/power-features/home-screen/): widgets for chats and scripts, any chat as an icon, and your files in other apps.
-- [**Private Space**](https://antigem.github.io/docs/power-features/private-space/): passwords, API keys and 2FA codes, encrypted and out of reach of the agents.
-- [**Your language**](https://antigem.github.io/docs/settings/language/): languages made by the community, or let an agent translate the app.
-- [**Notes and files**](https://antigem.github.io/docs/using-the-app/files-and-notes/): notes, to-dos and a file manager, also open to the agents.
-- [**Backups**](https://antigem.github.io/docs/power-features/backups/) and [**data protection**](https://antigem.github.io/docs/power-features/data-protection/): back up the environment, projects and chats, and guard against an accidental uninstall.
+- [**Themes**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): light, dark and custom themes, with drawn wallpapers or your own picture.
+- [**Pets**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): Gemmy and friends show which chats need you, even over other apps, with more in the Pet Store.
+- [**Floating chat**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): chat and keep notes on top of any other app.
+- [**Home screen**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): widgets for chats and scripts, any chat as an icon, and your files in other apps.
+- [**Private Space**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): passwords, API keys and 2FA codes, encrypted and out of reach of the agents.
+- [**Your language**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): languages made by the community, or let an agent translate the app.
+- [**Notes and files**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): notes, to-dos and a file manager, also open to the agents.
+- [**Backups**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs) and [**data protection**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): back up the environment, projects and chats, and guard against an accidental uninstall.
 
 ### Run the agents elsewhere
 
-- [**Connect to PC**](https://antigem.github.io/docs/power-features/connect-to-pc/): use the agents on your PC from the phone, with [ZHAEVIK for VS Code](https://github.com/antigem/antigem_vscode_extension). Same chats on both.
-- [**Server mode**](https://antigem.github.io/docs/power-features/server-mode/): run the agents on your own VPS, so they keep working while the phone sleeps. Full guide: [docs/remote-server.md](docs/remote-server.md).
-- **Cloud agents**: run [Antigravity](https://antigem.github.io/docs/agents/antigravity/) chats on a Google cloud machine.
+- [**Connect to PC**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): use the agents on your PC from the phone, with ZHAEVIK for VS Code (repository link pending). Same chats on both.
+- [**Server mode**](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs): run the agents on your own VPS, so they keep working while the phone sleeps. Full guide: [docs/remote-server.md](docs/remote-server.md).
+- **Cloud agents**: run [Antigravity](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs) chats on a Google cloud machine.
 
 > [!CAUTION]
 > A server on the internet is a target. Before you put the bridge on one, read the security part of the [server guide](docs/remote-server.md) and test your protections yourself.
@@ -144,15 +144,15 @@ Each one is the real CLI of its maker, running in the app's Linux environment. T
 
 ## Download
 
-Get the latest APK from [Releases](https://github.com/devlopersadik1/ZHAEVIK/releases). [Which APK to pick](https://antigem.github.io/docs/getting-started/downloads/), and [how to install it](https://antigem.github.io/docs/getting-started/installation/). Coming from the old `com.termux` build? See [Moving from the old app](https://antigem.github.io/docs/getting-started/moving-from-the-old-app/).
+Get the latest APK from [Releases](https://github.com/devlopersadik1/ZHAEVIK/releases). [Which APK to pick](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs), and [how to install it](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs). Coming from the old `com.termux` build? See [Moving from the old app](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs).
 
-**Termux inside, not a Termux fork.** The app is written from scratch and uses Termux's terminal libraries, bootstrap and packages. It installs as `com.zhaevik.ai` next to the Termux app, and rewrites each package for its own path instead of using proot, so everything runs at full speed. The common `termux-*` commands are built in; for the rest, install ZHAEVIK's [Termux:API](https://github.com/antigem/termux-api/releases) and [Termux:X11](https://github.com/antigem/termux-x11/releases/latest) companions ([details](https://antigem.github.io/docs/other-apps/termux-companions/)).
+**Termux inside, not a Termux fork.** The app is written from scratch and uses Termux's terminal libraries, bootstrap and packages. It installs as `com.zhaevik.ai` next to the Termux app, and rewrites each package for its own path instead of using proot, so everything runs at full speed. The common `termux-*` commands are built in; for the rest, install ZHAEVIK's Termux:API and Termux:X11 companions ([details](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs)).
 
 ---
 
 ## How it works
 
-The app talks to a local Go server, the bridge, which starts the agents and relays their work. More on the website: [How it works](https://antigem.github.io/docs/getting-started/how-it-works/).
+The app talks to a local Go server, the bridge, which starts the agents and relays their work. More on the website: [How it works](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs).
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
@@ -193,7 +193,7 @@ cd ZHAEVIK
 ./gradlew assembleDebug -Pabi=x86_64
 ```
 
-The APK is written to `app/build/outputs/apk/debug/`. The arm64 debug build is its own app, **ZHAEVIK Dev** (`com.zhaevik.debug`), so it installs next to the release one. Debug builds include the Ubuntu chroot's bridge; a release build adds it with `-Pchroot=true`. `./scripts/build_all_apks.sh` builds and copies the APK to `output/` (`--release`, `--x86_64` and `--chroot` choose the build). The project layout and more: [Build from source](https://antigem.github.io/docs/developers/build-from-source/).
+The APK is written to `app/build/outputs/apk/debug/`. The arm64 debug build is its own app, **ZHAEVIK Dev** (`com.zhaevik.debug`), so it installs next to the release one. Debug builds include the Ubuntu chroot's bridge; a release build adds it with `-Pchroot=true`. `./scripts/build_all_apks.sh` builds and copies the APK to `output/` (`--release`, `--x86_64` and `--chroot` choose the build). The project layout and more: [Build from source](https://github.com/devlopersadik1/ZHAEVIK/tree/main/user_docs).
 
 **Your own package name, app name or icon:** the package name must be exactly 10 characters, the length of `com.termux`, or the Linux terminal and the agents break. What to change and why: [docs/change-package-name-and-icon.md](docs/change-package-name-and-icon.md).
 

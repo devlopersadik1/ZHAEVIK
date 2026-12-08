@@ -6688,7 +6688,7 @@
     "settings.language.updatedToast": "{name} updated",
     "settings.language.allUpdated": "Languages updated",
     "settings.language.getMore": "Get more languages",
-    "settings.language.getMoreAbout": "Translations made by people who use ZHAEVIK, from the antigem_languages repository on GitHub. Downloaded languages can't be edited: duplicate one to change it.",
+    "settings.language.getMoreAbout": "Translations made by people who use ZHAEVIK, from the community language repository on GitHub. Downloaded languages can't be edited: duplicate one to change it.",
     "settings.language.checking": "Looking for languages…",
     "settings.language.showingSaved": "Showing the list saved on this phone.",
     "settings.language.noLanguagesYet": "No languages here yet. Translate ZHAEVIK into your language and send it, so everyone can use it.",
